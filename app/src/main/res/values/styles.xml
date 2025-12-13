@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Style dasar dengan warisan dari AppCompat -->
+    <style name="GreenText" parent="TextAppearance.AppCompat">
+        <item name="android:textColor">#006400</item> <!-- Warna hijau gelap -->
+    </style>
+
+    <!-- Style turunan (inheritance) -->
+    <style name="GreenText.Large">
+        <item name="android:textSize">22sp</item>
+    </style>
+
+    <!-- Style custom untuk button -->
+    <style name="MyButtonStyle">
+        <item name="android:background">#4CAF50</item> <!-- Hijau -->
+        <item name="android:textColor">#FFFFFF</item> <!-- Putih -->
+        <item name="android:padding">12dp</item>
+    </style>
+
+    <!-- Style untuk EditText -->
+    <style name="MyEditTextStyle">
+        <item name="android:background">#F5F5F5</item>
+        <item name="android:textColorHint">#757575</item>
+    </style>
+</resources>
