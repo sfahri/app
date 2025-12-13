@@ -1,24 +1,22 @@
-package com.example.myapplication;
+package com.example.myapplication; // SESUAIKAN PACKAGE ANDA!
 
 import android.os.Bundle;
-
-import androidx.activity.EdgeToEdge;
+import android.widget.GridView;
 import androidx.appcompat.app.AppCompatActivity;
-import androidx.core.graphics.Insets;
-import androidx.core.view.ViewCompat;
-import androidx.core.view.WindowInsetsCompat;
 
 public class MainActivity extends AppCompatActivity {
-
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        EdgeToEdge.enable(this);
-        setContentView(R.layout.activity_main);
-        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
-            Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
-            v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
-            return insets;
-        });
+
+        // ===== UNTUK BAGIAN 2: RELATIVE LAYOUT =====
+        // setContentView(R.layout.relative_layout);
+
+        // ===== UNTUK BAGIAN 3: GRID VIEW =====
+        setContentView(R.layout.gridview);
+
+        GridView gridView = findViewById(R.id.grid_view);
+        ImageAdapter adapter = new ImageAdapter(this);
+        gridView.setAdapter(adapter);
     }
 }
