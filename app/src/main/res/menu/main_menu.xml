@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/menu_second_activity"
+        android:title="Go to Second Activity"
+        android:showAsAction="never" />
+    <item
+        android:id="@+id/menu_show_toast"
+        android:title="Show Toast"
+        android:showAsAction="never" />
+    <item
+        android:id="@+id/menu_exit"
+        android:title="Exit"
+        android:showAsAction="never" />
+</menu>

@@ -1,22 +1,44 @@
-package com.example.myapplication; // SESUAIKAN PACKAGE ANDA!
+package com.example.myapplication; // Ganti dengan package name project Anda
 
+import android.content.Intent;
 import android.os.Bundle;
-import android.widget.GridView;
+import android.view.Menu;
+import android.view.MenuItem;
+import android.widget.Toast;
 import androidx.appcompat.app.AppCompatActivity;
 
 public class MainActivity extends AppCompatActivity {
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_main);
+    }
 
-        // ===== UNTUK BAGIAN 2: RELATIVE LAYOUT =====
-        // setContentView(R.layout.relative_layout);
+    // Membuat menu
+    @Override
+    public boolean onCreateOptionsMenu(Menu menu) {
+        getMenuInflater().inflate(R.menu.main_menu, menu);
+        return true;
+    }
 
-        // ===== UNTUK BAGIAN 3: GRID VIEW =====
-        setContentView(R.layout.gridview);
+    // Menangani klik menu
+    @Override
+    public boolean onOptionsItemSelected(MenuItem item) {
+        int id = item.getItemId();
 
-        GridView gridView = findViewById(R.id.grid_view);
-        ImageAdapter adapter = new ImageAdapter(this);
-        gridView.setAdapter(adapter);
+        if (id == R.id.menu_second_activity) {
+            Intent intent = new Intent(this, SecondActivity.class);
+            startActivity(intent);
+            return true;
+        } else if (id == R.id.menu_show_toast) {
+            Toast.makeText(this, "Hello from MainActivity!", Toast.LENGTH_SHORT).show();
+            return true;
+        } else if (id == R.id.menu_exit) {
+            finish(); // Menutup activity
+            return true;
+        }
+
+        return super.onOptionsItemSelected(item);
     }
 }
