@@ -1,33 +1,28 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<!-- GANTI SELURUH FILE INI DENGAN KODE DI BAWAH -->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
-    android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:orientation="vertical"
     tools:context=".MainActivity">
 
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="0dp"
-        android:layout_weight="1"
-        android:orientation="horizontal">
+    <!-- Tombol utama (sesuaikan dengan yang sudah ada) -->
+    <Button
+        android:id="@+id/btnOpenBrowse"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Buka Browser"
+        android:layout_centerInParent="true" />
 
-        <TextView
-            android:layout_width="0dp"
-            android:layout_height="match_parent"
-            android:layout_weight="1"
-            android:background="#FF0000"
-            android:gravity="center"
-            android:text="Merah"
-            android:textColor="#FFFFFF" />
+    <!-- TOMBOL BARU UNTUK LUAS LINGKARAN -->
+    <Button
+        android:id="@+id/btnCircleArea"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Hitung Luas Lingkaran"
+        android:layout_below="@id/btnOpenBrowse"
+        android:layout_marginTop="20dp"
+        android:layout_centerHorizontal="true" />
 
-        <TextView
-            android:layout_width="0dp"
-            android:layout_height="match_parent"
-            android:layout_weight="1"
-            android:background="#03FA40"
-            android:gravity="center"
-            android:text="Hijau" />
-    </LinearLayout>
-</LinearLayout>
+</RelativeLayout>

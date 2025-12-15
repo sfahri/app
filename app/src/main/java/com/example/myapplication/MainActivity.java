@@ -1,9 +1,11 @@
-package com.example.myapplication; // Ganti dengan package name project Anda
+package com.example.myapplication;
 
 import android.content.Intent;
 import android.os.Bundle;
 import android.view.Menu;
 import android.view.MenuItem;
+import android.view.View;
+import android.widget.Button;
 import android.widget.Toast;
 import androidx.appcompat.app.AppCompatActivity;
 
@@ -13,16 +15,36 @@ public class MainActivity extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
+
+        // 1. TOMBOL UNTUK BUKA BROWSER (jika sudah ada)
+        Button btnOpenBrowse = findViewById(R.id.btnOpenBrowse);
+        if (btnOpenBrowse != null) {
+            btnOpenBrowse.setOnClickListener(new View.OnClickListener() {
+                @Override
+                public void onClick(View v) {
+                    Toast.makeText(MainActivity.this, "Fitur Browser", Toast.LENGTH_SHORT).show();
+                }
+            });
+        }
+
+        // 2. TOMBOL UNTUK LUAS LINGKARAN (BARU)
+        Button btnCircleArea = findViewById(R.id.btnCircleArea);
+        btnCircleArea.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Intent intent = new Intent(MainActivity.this, CircleAreaActivity.class);
+                startActivity(intent);
+            }
+        });
     }
 
-    // Membuat menu
+    // ========== MENU OPTIONS ==========
     @Override
     public boolean onCreateOptionsMenu(Menu menu) {
         getMenuInflater().inflate(R.menu.main_menu, menu);
         return true;
     }
 
-    // Menangani klik menu
     @Override
     public boolean onOptionsItemSelected(MenuItem item) {
         int id = item.getItemId();
@@ -35,7 +57,7 @@ public class MainActivity extends AppCompatActivity {
             Toast.makeText(this, "Hello from MainActivity!", Toast.LENGTH_SHORT).show();
             return true;
         } else if (id == R.id.menu_exit) {
-            finish(); // Menutup activity
+            finish();
             return true;
         }
 
