@@ -1,28 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- GANTI SELURUH FILE INI DENGAN KODE DI BAWAH -->
-<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<androidx.fragment.app.FragmentContainerView
+    xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/fragment_container_view"
+    android:name="com.example.myapplication.FirstFragment"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".MainActivity">
-
-    <!-- Tombol utama (sesuaikan dengan yang sudah ada) -->
-    <Button
-        android:id="@+id/btnOpenBrowse"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Buka Browser"
-        android:layout_centerInParent="true" />
-
-    <!-- TOMBOL BARU UNTUK LUAS LINGKARAN -->
-    <Button
-        android:id="@+id/btnCircleArea"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Hitung Luas Lingkaran"
-        android:layout_below="@id/btnOpenBrowse"
-        android:layout_marginTop="20dp"
-        android:layout_centerHorizontal="true" />
-
-</RelativeLayout>
+    tools:context=".MainActivity" />

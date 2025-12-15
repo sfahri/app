@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="#E3F2FD">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="FRAGMENT PERTAMA"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#1565C0"
+        android:layout_marginBottom="40dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ini adalah Fragment pertama"
+        android:textSize="18sp"
+        android:textColor="#424242"
+        android:layout_marginBottom="60dp" />
+
+    <!-- GANTI MaterialButton DENGAN Button BIASA -->
+    <Button
+        android:id="@+id/btn_to_second"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="KE FRAGMENT KEDUA"
+        android:textSize="16sp"
+        android:padding="16dp"
+        android:backgroundTint="#2196F3"
+        android:textColor="#FFFFFF" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Modul 6 - Fragment dengan AndroidX"
+        android:textSize="14sp"
+        android:textColor="#757575"
+        android:layout_marginTop="80dp" />
+
+</LinearLayout>
